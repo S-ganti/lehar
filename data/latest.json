@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-13T05:20:25+00:00",
+ "generated": "2026-12-14T04:31:19+00:00",
  "moves": {
   "crude": 12.42,
   "natgas": 6.92,
-  "gold": -3.67,
+  "gold": -3.4,
   "usdinr": -1.94,
   "copper": 0.24,
   "alum": -6.61,
@@ -20,7 +20,7 @@
    "freq": "D",
    "monthly": 0.1779,
    "asof": "2026-12-08",
-   "n": 1335,
+   "n": 1334,
    "src": "Brent (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
@@ -28,15 +28,15 @@
    "freq": "D",
    "monthly": 0.3094,
    "asof": "2026-12-08",
-   "n": 1318,
+   "n": 1317,
    "src": "Henry Hub (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
   "gold": {
    "freq": "D",
-   "monthly": 0.0753,
-   "asof": "2026-12-11",
-   "n": 1286,
+   "monthly": 0.0733,
+   "asof": "2026-12-14",
+   "n": 1287,
    "src": "COMEX gold front month (Yahoo)",
    "method": "EWMA(0.94) daily"
   },
@@ -44,7 +44,7 @@
    "freq": "D",
    "monthly": 0.0159,
    "asof": "2026-12-11",
-   "n": 1356,
+   "n": 1355,
    "src": "USD/INR (ECB via Frankfurter)",
    "method": "EWMA(0.94) daily"
   },
@@ -144,25 +144,25 @@
     "v": 2.89
    },
    "unit": "USD/MMBtu",
-   "usual": 31.43,
+   "usual": 31.46,
    "z": 0.24,
    "avg_1y": 3.44,
    "vs_avg": -10.25,
    "z_level": 0.4
   },
   "gold": {
-   "v": 3743.7,
-   "asof": "2026-12-11",
+   "v": 3722.1,
+   "asof": "2026-12-14",
    "from": {
-    "date": "2026-11-13",
-    "v": 3886.3
+    "date": "2026-11-16",
+    "v": 3853.0
    },
    "unit": "USD/oz",
    "usual": 4.61,
-   "z": 0.83,
-   "avg_1y": 4427.65,
-   "vs_avg": -15.45,
-   "z_level": 3.72
+   "z": 0.77,
+   "avg_1y": 4425.25,
+   "vs_avg": -15.89,
+   "z_level": 3.84
   },
   "usdinr": {
    "v": 92.42,
@@ -173,7 +173,7 @@
    },
    "unit": "₹ per USD",
    "usual": 1.11,
-   "z": 1.77,
+   "z": 1.78,
    "avg_1y": 93.87,
    "vs_avg": -1.55,
    "z_level": 1.41
@@ -388,21 +388,21 @@
    "kinds": [
     "level"
    ],
-   "move": -3.67,
+   "move": -3.4,
    "usual": 4.61,
-   "z": 0.83,
-   "z_level": 3.72,
-   "avg_1y": 4427.65,
-   "vs_avg": -15.45,
+   "z": 0.77,
+   "z_level": 3.84,
+   "avg_1y": 4425.25,
+   "vs_avg": -15.89,
    "extreme": null,
    "span_years": 5,
    "from": {
-    "date": "2026-11-13",
-    "v": 3886.3
+    "date": "2026-11-16",
+    "v": 3853.0
    },
    "to": {
-    "date": "2026-12-11",
-    "v": 3743.7
+    "date": "2026-12-14",
+    "v": 3722.1
    },
    "unit": "USD/oz",
    "src": "COMEX gold front month (Yahoo)"
@@ -415,7 +415,7 @@
    ],
    "move": -1.94,
    "usual": 1.11,
-   "z": 1.77,
+   "z": 1.78,
    "z_level": 1.41,
    "avg_1y": 93.87,
    "vs_avg": -1.55,
