@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-15T10:56:32+00:00",
+ "generated": "2026-12-16T06:44:04+00:00",
  "moves": {
   "crude": 12.42,
   "natgas": 6.92,
-  "gold": -3.6,
-  "usdinr": -1.85,
+  "gold": -1.22,
+  "usdinr": -1.58,
   "copper": 0.24,
   "alum": -6.61,
   "ironore": -6.1,
@@ -34,17 +34,17 @@
   },
   "gold": {
    "freq": "D",
-   "monthly": 0.0733,
-   "asof": "2026-12-15",
-   "n": 1288,
+   "monthly": 0.0728,
+   "asof": "2026-12-16",
+   "n": 1289,
    "src": "COMEX gold front month (Yahoo)",
    "method": "EWMA(0.94) daily"
   },
   "usdinr": {
    "freq": "D",
-   "monthly": 0.0157,
-   "asof": "2026-12-14",
-   "n": 1356,
+   "monthly": 0.0154,
+   "asof": "2026-12-15",
+   "n": 1357,
    "src": "USD/INR (ECB via Frankfurter)",
    "method": "EWMA(0.94) daily"
   },
@@ -151,32 +151,32 @@
    "z_level": 0.4
   },
   "gold": {
-   "v": 3724.9,
+   "v": 3696.4,
+   "asof": "2026-12-16",
+   "from": {
+    "date": "2026-11-18",
+    "v": 3741.9
+   },
+   "unit": "USD/oz",
+   "usual": 4.62,
+   "z": 0.27,
+   "avg_1y": 4420.22,
+   "vs_avg": -16.38,
+   "z_level": 3.96
+  },
+  "usdinr": {
+   "v": 92.0,
    "asof": "2026-12-15",
    "from": {
     "date": "2026-11-17",
-    "v": 3864.2
-   },
-   "unit": "USD/oz",
-   "usual": 4.61,
-   "z": 0.81,
-   "avg_1y": 4422.69,
-   "vs_avg": -15.78,
-   "z_level": 3.81
-  },
-  "usdinr": {
-   "v": 92.19,
-   "asof": "2026-12-14",
-   "from": {
-    "date": "2026-11-16",
-    "v": 93.93
+    "v": 93.48
    },
    "unit": "₹ per USD",
    "usual": 1.11,
-   "z": 1.69,
-   "avg_1y": 93.88,
-   "vs_avg": -1.8,
-   "z_level": 1.65
+   "z": 1.45,
+   "avg_1y": 93.89,
+   "vs_avg": -2.01,
+   "z_level": 1.84
   },
   "copper": {
    "v": 14507.97,
@@ -307,155 +307,29 @@
  },
  "events": [
   {
-   "series": "copper",
-   "freq": "M",
-   "kinds": [
-    "high"
-   ],
-   "move": 0.24,
-   "usual": 4.26,
-   "z": 0.06,
-   "z_level": 2.35,
-   "avg_1y": 13156.64,
-   "vs_avg": 10.27,
-   "extreme": "high",
-   "span_years": 5,
-   "from": {
-    "date": "2026-09-01",
-    "v": 14473.06
-   },
-   "to": {
-    "date": "2026-10-01",
-    "v": 14507.97
-   },
-   "unit": "USD/t",
-   "src": "Copper (IMF via FRED)"
-  },
-  {
-   "series": "sugar",
-   "freq": "M",
-   "kinds": [
-    "move",
-    "level"
-   ],
-   "move": 12.81,
-   "usual": 6.86,
-   "z": 1.82,
-   "z_level": 4.02,
-   "avg_1y": 15.49,
-   "vs_avg": 30.52,
-   "extreme": null,
-   "span_years": 5,
-   "from": {
-    "date": "2026-09-01",
-    "v": 17.92
-   },
-   "to": {
-    "date": "2026-10-01",
-    "v": 20.22
-   },
-   "unit": "US cents/lb",
-   "src": "Sugar (IMF via FRED)"
-  },
-  {
-   "series": "wheat",
-   "freq": "M",
-   "kinds": [
-    "move"
-   ],
-   "move": -11.89,
-   "usual": 6.8,
-   "z": 1.93,
-   "z_level": 1.11,
-   "avg_1y": 202.24,
-   "vs_avg": 7.54,
-   "extreme": null,
-   "span_years": 5,
-   "from": {
-    "date": "2026-09-01",
-    "v": 246.85
-   },
-   "to": {
-    "date": "2026-10-01",
-    "v": 217.49
-   },
-   "unit": "USD/t",
-   "src": "Wheat (IMF via FRED)"
-  },
-  {
    "series": "gold",
    "freq": "D",
    "kinds": [
     "level"
    ],
-   "move": -3.6,
-   "usual": 4.61,
-   "z": 0.81,
-   "z_level": 3.81,
-   "avg_1y": 4422.69,
-   "vs_avg": -15.78,
+   "move": -1.22,
+   "usual": 4.62,
+   "z": 0.27,
+   "z_level": 3.96,
+   "avg_1y": 4420.22,
+   "vs_avg": -16.38,
    "extreme": null,
    "span_years": 5,
    "from": {
-    "date": "2026-11-17",
-    "v": 3864.2
+    "date": "2026-11-18",
+    "v": 3741.9
    },
    "to": {
-    "date": "2026-12-15",
-    "v": 3724.9
+    "date": "2026-12-16",
+    "v": 3696.4
    },
    "unit": "USD/oz",
    "src": "COMEX gold front month (Yahoo)"
-  },
-  {
-   "series": "usdinr",
-   "freq": "D",
-   "kinds": [
-    "move"
-   ],
-   "move": -1.85,
-   "usual": 1.11,
-   "z": 1.69,
-   "z_level": 1.65,
-   "avg_1y": 93.88,
-   "vs_avg": -1.8,
-   "extreme": null,
-   "span_years": 5,
-   "from": {
-    "date": "2026-11-16",
-    "v": 93.93
-   },
-   "to": {
-    "date": "2026-12-14",
-    "v": 92.19
-   },
-   "unit": "₹ per USD",
-   "src": "USD/INR (ECB via Frankfurter)"
-  },
-  {
-   "series": "alum",
-   "freq": "M",
-   "kinds": [
-    "move"
-   ],
-   "move": -6.61,
-   "usual": 4.52,
-   "z": 1.55,
-   "z_level": 1.19,
-   "avg_1y": 3225.44,
-   "vs_avg": -5.1,
-   "extreme": null,
-   "span_years": 5,
-   "from": {
-    "date": "2026-09-01",
-    "v": 3277.43
-   },
-   "to": {
-    "date": "2026-10-01",
-    "v": 3060.88
-   },
-   "unit": "USD/t",
-   "src": "Aluminium (IMF via FRED)"
   }
  ],
  "degraded_sources": [],
