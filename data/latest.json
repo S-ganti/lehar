@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-17T18:34:09+00:00",
+ "generated": "2026-12-18T18:16:57+00:00",
  "moves": {
   "crude": -10.34,
   "natgas": 2.81,
-  "gold": 1.3,
-  "usdinr": -1.07,
-  "copper": 0.24,
-  "alum": -6.61,
-  "ironore": -6.1,
-  "coal": 3.22,
-  "palm": -4.04,
-  "natrub": 3.32,
-  "sugar": 12.81,
-  "wheat": -11.89,
-  "cocoa": -2.65
+  "gold": 4.64,
+  "usdinr": -0.4,
+  "copper": -9.65,
+  "alum": 1.01,
+  "ironore": -0.94,
+  "coal": -0.71,
+  "palm": -6.78,
+  "natrub": -5.39,
+  "sugar": -10.04,
+  "wheat": -9.72,
+  "cocoa": -7.08
  },
  "vols": {
   "crude": {
    "freq": "D",
    "monthly": 0.1886,
    "asof": "2026-12-15",
-   "n": 1339,
+   "n": 1338,
    "src": "Brent (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
@@ -28,95 +28,95 @@
    "freq": "D",
    "monthly": 0.2973,
    "asof": "2026-12-15",
-   "n": 1321,
+   "n": 1320,
    "src": "Henry Hub (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
   "gold": {
    "freq": "D",
-   "monthly": 0.0808,
-   "asof": "2026-12-17",
-   "n": 1290,
+   "monthly": 0.0803,
+   "asof": "2026-12-18",
+   "n": 1291,
    "src": "COMEX gold front month (Yahoo)",
    "method": "EWMA(0.94) daily"
   },
   "usdinr": {
    "freq": "D",
-   "monthly": 0.0147,
-   "asof": "2026-12-17",
+   "monthly": 0.0143,
+   "asof": "2026-12-18",
    "n": 1358,
    "src": "USD/INR (ECB via Frankfurter)",
    "method": "EWMA(0.94) daily"
   },
   "copper": {
    "freq": "M",
-   "monthly": 0.0396,
-   "asof": "2026-10-01",
-   "n": 61,
+   "monthly": 0.0441,
+   "asof": "2026-11-01",
+   "n": 62,
    "src": "Copper (IMF via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
   "alum": {
    "freq": "M",
    "monthly": 0.0477,
-   "asof": "2026-10-01",
-   "n": 61,
+   "asof": "2026-11-01",
+   "n": 62,
    "src": "Aluminium (IMF via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
   "ironore": {
    "freq": "M",
-   "monthly": 0.0522,
-   "asof": "2026-10-01",
-   "n": 61,
+   "monthly": 0.0489,
+   "asof": "2026-11-01",
+   "n": 62,
    "src": "Iron ore (IMF via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
   "coal": {
    "freq": "M",
-   "monthly": 0.065,
-   "asof": "2026-10-01",
-   "n": 61,
+   "monthly": 0.0609,
+   "asof": "2026-11-01",
+   "n": 62,
    "src": "Australian thermal coal (IMF via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
   "palm": {
    "freq": "M",
-   "monthly": 0.0489,
-   "asof": "2026-10-01",
-   "n": 61,
+   "monthly": 0.0504,
+   "asof": "2026-11-01",
+   "n": 62,
    "src": "Palm oil (IMF via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
   "natrub": {
    "freq": "M",
-   "monthly": 0.0695,
-   "asof": "2026-10-01",
-   "n": 61,
+   "monthly": 0.0703,
+   "asof": "2026-11-01",
+   "n": 62,
    "src": "Rubber (IMF via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
   "sugar": {
    "freq": "M",
-   "monthly": 0.0687,
-   "asof": "2026-10-01",
-   "n": 61,
+   "monthly": 0.0705,
+   "asof": "2026-11-01",
+   "n": 62,
    "src": "Sugar (IMF via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
   "wheat": {
    "freq": "M",
-   "monthly": 0.0686,
-   "asof": "2026-10-01",
-   "n": 61,
+   "monthly": 0.0707,
+   "asof": "2026-11-01",
+   "n": 62,
    "src": "Wheat (IMF via FRED)",
    "method": "rolling 36m std of monthly returns"
   },
   "cocoa": {
    "freq": "M",
-   "monthly": 0.1511,
-   "asof": "2026-10-01",
-   "n": 61,
+   "monthly": 0.1509,
+   "asof": "2026-11-01",
+   "n": 62,
    "src": "Cocoa (IMF via FRED)",
    "method": "rolling 36m std of monthly returns"
   }
@@ -144,192 +144,267 @@
     "v": 3.2
    },
    "unit": "USD/MMBtu",
-   "usual": 31.58,
+   "usual": 31.63,
    "z": 0.1,
    "avg_1y": 3.41,
    "vs_avg": -3.39,
    "z_level": 0.13
   },
   "gold": {
-   "v": 3733.3,
-   "asof": "2026-12-17",
+   "v": 3678.4,
+   "asof": "2026-12-18",
    "from": {
-    "date": "2026-11-19",
-    "v": 3685.5
+    "date": "2026-11-20",
+    "v": 3515.4
    },
    "unit": "USD/oz",
    "usual": 4.62,
-   "z": 0.29,
-   "avg_1y": 4417.45,
-   "vs_avg": -15.49,
-   "z_level": 3.73
+   "z": 1.0,
+   "avg_1y": 4414.74,
+   "vs_avg": -16.68,
+   "z_level": 4.04
   },
   "usdinr": {
-   "v": 92.3,
-   "asof": "2026-12-17",
+   "v": 92.31,
+   "asof": "2026-12-18",
    "from": {
-    "date": "2026-11-19",
-    "v": 93.3
+    "date": "2026-11-20",
+    "v": 92.68
    },
    "unit": "₹ per USD",
    "usual": 1.11,
-   "z": 0.98,
-   "avg_1y": 93.91,
+   "z": 0.36,
+   "avg_1y": 93.92,
    "vs_avg": -1.71,
    "z_level": 1.56
   },
   "copper": {
-   "v": 14507.97,
-   "asof": "2026-10-01",
+   "v": 13108.56,
+   "asof": "2026-11-01",
    "from": {
-    "date": "2026-09-01",
-    "v": 14473.06
+    "date": "2026-10-01",
+    "v": 14507.97
    },
    "unit": "USD/t",
    "usual": 4.26,
-   "z": 0.06,
-   "avg_1y": 13156.64,
-   "vs_avg": 10.27,
-   "z_level": 2.35
+   "z": 2.43,
+   "avg_1y": 13348.02,
+   "vs_avg": -1.79,
+   "z_level": 0.43
   },
   "alum": {
-   "v": 3060.88,
-   "asof": "2026-10-01",
+   "v": 3091.64,
+   "asof": "2026-11-01",
    "from": {
-    "date": "2026-09-01",
-    "v": 3277.43
+    "date": "2026-10-01",
+    "v": 3060.88
    },
    "unit": "USD/t",
-   "usual": 4.52,
-   "z": 1.55,
-   "avg_1y": 3225.44,
-   "vs_avg": -5.1,
-   "z_level": 1.19
+   "usual": 4.63,
+   "z": 0.22,
+   "avg_1y": 3248.15,
+   "vs_avg": -4.82,
+   "z_level": 1.09
   },
   "ironore": {
-   "v": 94.31,
-   "asof": "2026-10-01",
+   "v": 93.42,
+   "asof": "2026-11-01",
    "from": {
-    "date": "2026-09-01",
-    "v": 100.44
+    "date": "2026-10-01",
+    "v": 94.31
    },
    "unit": "USD/dmt",
-   "usual": 6.87,
-   "z": 0.95,
-   "avg_1y": 104.21,
-   "vs_avg": -9.5,
+   "usual": 6.82,
+   "z": 0.14,
+   "avg_1y": 103.15,
+   "vs_avg": -9.43,
    "z_level": 1.5
   },
   "coal": {
-   "v": 158.8,
-   "asof": "2026-10-01",
+   "v": 157.66,
+   "asof": "2026-11-01",
    "from": {
-    "date": "2026-09-01",
-    "v": 153.84
+    "date": "2026-10-01",
+    "v": 158.8
    },
    "unit": "USD/t",
-   "usual": 12.89,
-   "z": 0.26,
-   "avg_1y": 136.39,
-   "vs_avg": 16.43,
-   "z_level": 1.25
+   "usual": 12.88,
+   "z": 0.06,
+   "avg_1y": 139.91,
+   "vs_avg": 12.69,
+   "z_level": 0.99
   },
   "palm": {
-   "v": 1087.36,
-   "asof": "2026-10-01",
+   "v": 1013.64,
+   "asof": "2026-11-01",
    "from": {
-    "date": "2026-09-01",
-    "v": 1133.13
+    "date": "2026-10-01",
+    "v": 1087.36
    },
    "unit": "USD/t",
    "usual": 5.9,
-   "z": 0.72,
-   "avg_1y": 1079.35,
-   "vs_avg": 0.74,
-   "z_level": 0.13
+   "z": 1.22,
+   "avg_1y": 1082.4,
+   "vs_avg": -6.35,
+   "z_level": 1.15
   },
   "natrub": {
-   "v": 129.28,
-   "asof": "2026-10-01",
+   "v": 122.31,
+   "asof": "2026-11-01",
    "from": {
-    "date": "2026-09-01",
-    "v": 125.12
+    "date": "2026-10-01",
+    "v": 129.28
    },
    "unit": "US cents/lb",
-   "usual": 7.21,
-   "z": 0.47,
-   "avg_1y": 115.42,
-   "vs_avg": 12.01,
-   "z_level": 1.63
+   "usual": 7.23,
+   "z": 0.79,
+   "avg_1y": 117.84,
+   "vs_avg": 3.79,
+   "z_level": 0.53
   },
   "sugar": {
-   "v": 20.22,
-   "asof": "2026-10-01",
+   "v": 18.19,
+   "asof": "2026-11-01",
    "from": {
-    "date": "2026-09-01",
-    "v": 17.92
+    "date": "2026-10-01",
+    "v": 20.22
    },
    "unit": "US cents/lb",
    "usual": 6.86,
-   "z": 1.82,
-   "avg_1y": 15.49,
-   "vs_avg": 30.52,
-   "z_level": 4.02
+   "z": 1.59,
+   "avg_1y": 15.79,
+   "vs_avg": 15.21,
+   "z_level": 2.13
   },
   "wheat": {
-   "v": 217.49,
-   "asof": "2026-10-01",
+   "v": 196.35,
+   "asof": "2026-11-01",
    "from": {
-    "date": "2026-09-01",
-    "v": 246.85
+    "date": "2026-10-01",
+    "v": 217.49
    },
    "unit": "USD/t",
-   "usual": 6.8,
-   "z": 1.93,
-   "avg_1y": 202.24,
-   "vs_avg": 7.54,
-   "z_level": 1.11
+   "usual": 6.81,
+   "z": 1.55,
+   "avg_1y": 204.5,
+   "vs_avg": -3.98,
+   "z_level": 0.62
   },
   "cocoa": {
-   "v": 5741.82,
-   "asof": "2026-10-01",
+   "v": 5335.43,
+   "asof": "2026-11-01",
    "from": {
-    "date": "2026-09-01",
-    "v": 5898.13
+    "date": "2026-10-01",
+    "v": 5741.82
    },
    "unit": "USD/t",
-   "usual": 13.01,
-   "z": 0.22,
-   "avg_1y": 4869.38,
-   "vs_avg": 17.92,
-   "z_level": 1.35
+   "usual": 13.25,
+   "z": 0.59,
+   "avg_1y": 4848.11,
+   "vs_avg": 10.05,
+   "z_level": 0.77
   }
  },
  "events": [
+  {
+   "series": "copper",
+   "freq": "M",
+   "kinds": [
+    "move"
+   ],
+   "move": -9.65,
+   "usual": 4.26,
+   "z": 2.43,
+   "z_level": 0.43,
+   "avg_1y": 13348.02,
+   "vs_avg": -1.79,
+   "extreme": null,
+   "span_years": 5,
+   "from": {
+    "date": "2026-10-01",
+    "v": 14507.97
+   },
+   "to": {
+    "date": "2026-11-01",
+    "v": 13108.56
+   },
+   "unit": "USD/t",
+   "src": "Copper (IMF via FRED)"
+  },
   {
    "series": "gold",
    "freq": "D",
    "kinds": [
     "level"
    ],
-   "move": 1.3,
+   "move": 4.64,
    "usual": 4.62,
-   "z": 0.29,
-   "z_level": 3.73,
-   "avg_1y": 4417.45,
-   "vs_avg": -15.49,
+   "z": 1.0,
+   "z_level": 4.04,
+   "avg_1y": 4414.74,
+   "vs_avg": -16.68,
    "extreme": null,
    "span_years": 5,
    "from": {
-    "date": "2026-11-19",
-    "v": 3685.5
+    "date": "2026-11-20",
+    "v": 3515.4
    },
    "to": {
-    "date": "2026-12-17",
-    "v": 3733.3
+    "date": "2026-12-18",
+    "v": 3678.4
    },
    "unit": "USD/oz",
    "src": "COMEX gold front month (Yahoo)"
+  },
+  {
+   "series": "sugar",
+   "freq": "M",
+   "kinds": [
+    "move"
+   ],
+   "move": -10.04,
+   "usual": 6.86,
+   "z": 1.59,
+   "z_level": 2.13,
+   "avg_1y": 15.79,
+   "vs_avg": 15.21,
+   "extreme": null,
+   "span_years": 5,
+   "from": {
+    "date": "2026-10-01",
+    "v": 20.22
+   },
+   "to": {
+    "date": "2026-11-01",
+    "v": 18.19
+   },
+   "unit": "US cents/lb",
+   "src": "Sugar (IMF via FRED)"
+  },
+  {
+   "series": "wheat",
+   "freq": "M",
+   "kinds": [
+    "move"
+   ],
+   "move": -9.72,
+   "usual": 6.81,
+   "z": 1.55,
+   "z_level": 0.62,
+   "avg_1y": 204.5,
+   "vs_avg": -3.98,
+   "extreme": null,
+   "span_years": 5,
+   "from": {
+    "date": "2026-10-01",
+    "v": 217.49
+   },
+   "to": {
+    "date": "2026-11-01",
+    "v": 196.35
+   },
+   "unit": "USD/t",
+   "src": "Wheat (IMF via FRED)"
   }
  ],
  "degraded_sources": [],
