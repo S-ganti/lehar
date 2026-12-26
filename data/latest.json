@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T19:23:38+00:00",
+ "generated": "2026-12-26T18:14:54+00:00",
  "moves": {
   "crude": 1.36,
   "natgas": -17.68,
@@ -20,7 +20,7 @@
    "freq": "D",
    "monthly": 0.1863,
    "asof": "2026-12-22",
-   "n": 1338,
+   "n": 1337,
    "src": "Brent (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
@@ -28,7 +28,7 @@
    "freq": "D",
    "monthly": 0.313,
    "asof": "2026-12-22",
-   "n": 1321,
+   "n": 1320,
    "src": "Henry Hub (EIA via FRED)",
    "method": "EWMA(0.94) daily"
   },
@@ -44,7 +44,7 @@
    "freq": "D",
    "monthly": 0.0135,
    "asof": "2026-12-24",
-   "n": 1357,
+   "n": 1356,
    "src": "USD/INR (ECB via Frankfurter)",
    "method": "EWMA(0.94) daily"
   },
@@ -130,7 +130,7 @@
     "v": 91.8
    },
    "unit": "USD/bbl",
-   "usual": 10.28,
+   "usual": 10.29,
    "z": 0.14,
    "avg_1y": 95.54,
    "vs_avg": -2.6,
